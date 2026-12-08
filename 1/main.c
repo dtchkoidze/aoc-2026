@@ -6,8 +6,8 @@
 
 typedef struct ret {
     int error;
-    int max_product;
     int min_product;
+    int max_product;
 } ret;
 
 ret min_max_product() {

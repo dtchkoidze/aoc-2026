@@ -9,7 +9,6 @@
 #include <unistd.h>
 #include <inttypes.h>
 
-
 #define INPUT "input2"
 #define OBJ_NAMES_MAX 1000
 
